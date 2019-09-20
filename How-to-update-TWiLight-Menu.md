@@ -23,3 +23,7 @@ Please move them to that folder before updating.
 ## DSiWarehax/Unlaunch Update instructions
 1. Download the latest version [here](https://github.com/RocketRobz/TWiLightMenu/releases).
 2. In the .7z file, copy `_nds/`, `DSi&3DS - SD card users/_nds/`, and `DSi&3DS - SD card users/boot.nds` to the root of your SD.
+
+## Flashcard Update instructions
+1. Download the latest version [here](https://github.com/RocketRobz/TWiLightMenu/releases).
+2. In the .7z file, copy `_nds/`, `Flashcard users/_nds/`, and `Flashcard users/boot.nds` to the root of your SD.
