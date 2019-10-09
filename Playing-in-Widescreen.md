@@ -14,7 +14,7 @@ If your first version was v9.0.0 or later, you can skip this step.
 1. Select `00040138`.
 1. Select `#0000102`. (# is 2 on new3DS, and 0 on old3DS)
 1. Select `content`.
-1. Select `000000##.app`. (## represents any number.)
+1. Select `000000##.app`. (## represents the highest number you find.)
 1. Select `NCCH image options...`.
 1. Select `Mount image to drive`.
 1. Enter path, when asked to.
