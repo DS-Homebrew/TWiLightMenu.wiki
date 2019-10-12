@@ -8,7 +8,7 @@ Please move them to that folder before updating.
 4. Continue with your preferred instructions below.
 
 ## DSi CFW Update instructions
-1. Download the latest version [here](https://github.com/RocketRobz/TWiLightMenu/releases).
+1. Download the latest version [here](https://github.com/DS-Homebrew/TWiLightMenu/releases).
 2. In the .7z file, copy `_nds/`, the folders in `DSi - CFW users/SDNAND root/`, and `DSi&3DS - SD card users/_nds/` to the root of your SD, as well as `DSi&3DS - SD card users/boot.nds`.
    - When copying from `DSi - CFW users/SDNAND root/` if you're asked to merge/replace, click `Yes`. Be careful if you're on macOS, as it'll delete the folders, instead of merging them.
 
@@ -19,16 +19,16 @@ Please move them to that folder before updating.
 4. Do Step 3 again, but for `nds-bootstrap`.
 
 ## 3DS CFW Update instructions (Manual method)
-1. Download the latest version [here](https://github.com/RocketRobz/TWiLightMenu/releases).
+1. Download the latest version [here](https://github.com/DS-Homebrew/TWiLightMenu/releases).
 2. Copy `_nds/` and `DSi&3DS - SD card users/_nds/` to the root of your SD, overwriting the `_nds` folder there.
 3. Copy what's in `3DS - CFW users` to the root of your SD.
 4. Delete TWiLight Menu++ from DSiWare Data Management in System Settings. (Skip, if your console is an iQue.)
 5. Install the two CIAs.
 
 ## DSiWarehax/Unlaunch Update instructions
-1. Download the latest version [here](https://github.com/RocketRobz/TWiLightMenu/releases).
+1. Download the latest version [here](https://github.com/DS-Homebrew/TWiLightMenu/releases).
 2. In the .7z file, copy `_nds/`, `DSi&3DS - SD card users/_nds/`, and `DSi&3DS - SD card users/boot.nds` to the root of your SD.
 
 ## Flashcard Update instructions
-1. Download the latest version [here](https://github.com/RocketRobz/TWiLightMenu/releases).
+1. Download the latest version [here](https://github.com/DS-Homebrew/TWiLightMenu/releases).
 2. In the .7z file, copy `_nds/`, `Flashcard users/_nds/`, and `Flashcard users/boot.nds` to the root of your SD.
