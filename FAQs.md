@@ -2,7 +2,6 @@
 A: 
 - First, check [the nds-bootstrap compatibility list](https://docs.google.com/spreadsheets/d/1LRTkXOUXraTMjg1eedz_f7b5jiuyMv2x6e_jY_nyHSc/htmlview#gid=0) and make sure your game is compatible.
 - If the game your trying to launch is a DSi Enhanced game then make sure that TWiLight Menu++ is set to use `DS Mode`.
-- If you're on a CFW DSi make sure that your launching `HIYACFW` in Unlaunch, *not `TWLMENUPP`*, as nds-bootstrap requires Hiya CFW.
 
 ## Q: How do I use cheats?
 A: You need to have the file `sd:/_nds/TWiLightMenu/extras/usrcheat.dat`. The most updated cheat database is [DeadSkullzJr's](https://gbatemp.net/threads/deadskullzjrs-flashcart-cheat-databases.488711/).
