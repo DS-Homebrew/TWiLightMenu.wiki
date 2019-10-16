@@ -6,7 +6,7 @@ Instructions by @Dakkon7, modified by me:
 
 1. Run RAMDisk
 1. Click View -> Advanced
-1. For Disk Size, type `12` for DSi, or `28` for 3DS, above `Max 1023 MB`.
+1. For Disk Size, type `12` for DSi, or `28` for 3DS, above **Max 1023 MB**.
 1. Un-mark Create TEMP Directory, if it's already marked.
 1. Click Load/Save
 1. Click `Start RAMDisk`, and a new window for your .img should appear.
