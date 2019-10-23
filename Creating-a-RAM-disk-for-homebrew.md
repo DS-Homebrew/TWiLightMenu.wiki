@@ -10,7 +10,7 @@ Instructions by @Dakkon7, modified by me:
 1. Un-mark **Create TEMP Directory**, if it's already marked.
 1. Click **Load/Save**
 1. Click `Start RAMDisk`, and a new window for your .img should appear.
-1. Place any file and/or folder the homebrew expects there.
+1. Place any file and/or folder the homebrew expects there, and/or file(s) you want to use.
 1. In the RAMDisk program, click `Save Disk Image Now`.
 1. Save `romname.img` to a folder called `ramdisks` in the .nds file location.
 1. Click `Stop RAMDisk` when you're done.
