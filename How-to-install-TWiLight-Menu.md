@@ -7,7 +7,7 @@
 4. (Unlaunch users without HiyaCFW) In Unlaunch menu, go to options, and set the `No button` option to `TWLMENUPP`.
 
 ## Installing (3DS/2DS, via Updater)
-1. Install the updater [here](https://github.com/RocketRobz/TWiLightMenu-Updater/releases).
+1. Install the updater [here](https://github.com/RocketRobz/TWiLightMenu-Updater/releases), or with [QR code](https://gbatemp.b-cdn.net/attachments/twlmupdater-qrcode-png.187568/).
 2. Launch the updater.
 3. Touch `Release` next to `TWL Menu++`. Extraction may take a while.
 4. Do Step 3 again, but for `nds-bootstrap`.
