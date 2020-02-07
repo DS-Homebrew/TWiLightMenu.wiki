@@ -1,5 +1,5 @@
 1. Make sure box art/game cover is set to be shown in TWiLight Menu++ settings.
-2. Download a png box art pack from here.
+2. Download a png box art pack from [here](https://www.gametdb.com/DS/Downloads#cover_packs).
 3. Extract the .png files to `sd:/_nds/TWiLightMenu/boxart`.
 4. Your DS game's box art/game cover will now be shown!
 
