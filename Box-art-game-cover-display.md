@@ -14,4 +14,4 @@ NES/GEN/MD/SFC/MS/GG: 84x115
 SNES: 158x115
 ```
 
-Individual box art can also be downloaded from GameTDB, under the S Covers (png) category.
+Individual box art can also be downloaded from GameTDB, under the **S Covers (png)** category.
