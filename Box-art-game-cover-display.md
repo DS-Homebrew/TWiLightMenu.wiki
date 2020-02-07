@@ -3,7 +3,7 @@
 3. Extract the .png files to `sd:/_nds/TWiLightMenu/boxart`.
 4. Your DS game's box art/game cover will now be shown!
 
-To add your own box art:    
+**To add your own box art:**    
 Place them in `sd:/_nds/TWiLightMenu/boxart`.    
 Can either have the game's TID (ex. `ASME.png`), or the filename (ex. `SM64DS.nds.png`).    
 Must be in `.png` format, with the following sizes:    
