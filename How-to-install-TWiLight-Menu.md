@@ -1,4 +1,8 @@
-*NOTE for 3DS/2DS users:* If you are coming from TWLoader, uninstall all of the TWLoader applications using a CIA manager (for example, FBI)
+**WARNING**    
+Do not use this with SD cards that are 64GB or above. Your SD card will be corrupted, due to an issue with either libnds or libfat.
+
+*NOTE for 3DS/2DS users:*    
+If you are coming from TWLoader, uninstall all of the TWLoader applications using a CIA manager (for example, FBI)
 
 ## Installing (DSi users with Unlaunch and/or HiyaCFW)
 1. In the 7z file, extract the `_nds` folder from both the 7z root and the `DSi&3DS - SD card users` folder, to the SD Card root. Merge folders, when asked to.
