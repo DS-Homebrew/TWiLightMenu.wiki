@@ -13,7 +13,7 @@ Please move them to that folder before updating.
    - When copying from `DSi - CFW users/SDNAND root/` click `Replace` on Windows (if asked). On macOS click `Merge` (if `Merge` is not a choice hold alt/option when dragging the folder)
 
 ## 3DS CFW Update instructions (via Universal-Updater)
-1. Setup Universal-Updater for your system (via either installing the 3dsx or cia).
+1. Setup [Universal-Updater](https://github.com/Universal-Team/Universal-Updater/releases) for your system (via either installing the 3dsx or cia).
 2. Download the `NTR/TWL` Script. Do so via following the on screen prompts.
 3. Go into the list of scripts, select the script you just downloaded and select what you'd like to update.
 
