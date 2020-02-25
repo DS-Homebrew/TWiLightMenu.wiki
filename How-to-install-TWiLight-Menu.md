@@ -1,5 +1,5 @@
 **WARNING**    
-Do not use this with SD cards that are 64GB or above. Your SD card will be corrupted, due to an issue with either libnds or libfat.
+When using this with SD cards that are 64GB or above, make sure "Save FAT table cache" is disabled. Your SD card may become corrupt, due to an issue with saved FAT tables by nds-bootstrap.
 
 *NOTE for 3DS/2DS users:*    
 If you are coming from TWLoader, uninstall all of the TWLoader applications using a CIA manager (for example, FBI)
