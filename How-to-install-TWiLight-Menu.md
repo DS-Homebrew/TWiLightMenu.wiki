@@ -14,11 +14,10 @@ If you want to use TWL clock speed and/or VRAM boost on your flashcard games, la
 3. Extract what's in `DSi - CFW users/SDNAND root` to the root of your SD card.
 4. (Unlaunch users without HiyaCFW) In Unlaunch menu, go to options, and set the `No button` option to `TWLMENUPP`.
 
-## Installing (3DS/2DS, via Updater)
-1. Install the updater [here](https://github.com/RocketRobz/TWiLightMenu-Updater/releases), or with [QR code](https://gbatemp.b-cdn.net/attachments/twlmupdater-qrcode-png.187568/).
-2. Launch the updater.
-3. Touch `Release` next to `TWL Menu++`. Extraction may take a while.
-4. Do Step 3 again, but for `nds-bootstrap`.
+## Installing (3DS/2DS, via Universal-Updater)
+1. Setup [Universal-Updater](https://github.com/Universal-Team/Universal-Updater/releases) for your system (via either installing the 3dsx or cia).
+2. Download the `NTR/TWL` Script. Do so via following the on screen prompts.
+3. Go into the list of scripts, select the script you just downloaded and select what you'd like to download.
 
 ## Installing (3DS, Manual method)
 1. Delete the `_nds` folder from the root of your SD card, if it exists
