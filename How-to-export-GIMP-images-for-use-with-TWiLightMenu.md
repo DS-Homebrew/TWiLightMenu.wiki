@@ -1,3 +1,5 @@
+**NOTE:** As of TWLMenu++ now supporting `.png` files, this page is now out of date.
+
 ## What you need
 - Gimp (GNU Image Manipulation Program)
 - An image
