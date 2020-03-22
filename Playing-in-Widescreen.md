@@ -1,4 +1,4 @@
-Requires an Old/New Nintendo 3DS or 2DS console, and a 64-bit Windows PC.
+Requires an Old/New Nintendo 3DS or 2DS console.
 
 **Preparation**
 * Make sure Luma's `boot.firm` is on the SD root for this to work.
