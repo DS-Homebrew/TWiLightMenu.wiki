@@ -1,7 +1,7 @@
 ## Q: Why do I get a white screen when trying to load a game from SD Card?    
 A: 
 - First, check [the nds-bootstrap compatibility list](https://docs.google.com/spreadsheets/d/1LRTkXOUXraTMjg1eedz_f7b5jiuyMv2x6e_jY_nyHSc/htmlview#gid=0) and make sure your game is compatible.
-- If the game your trying to launch is a DSi Enhanced game then make sure that TWiLight Menu++ is set to use `DS Mode`.
+- If the game that's attempted to be launched is a DSi Enhanced game, then make sure that TWiLight Menu++ is set to use `DS Mode`.
 - If it worked before, delete the `fatTable` and `patchOffsetCache` folders in sd:/_nds/nds-bootstrap/
 
 ## Q: How do I use cheats?
