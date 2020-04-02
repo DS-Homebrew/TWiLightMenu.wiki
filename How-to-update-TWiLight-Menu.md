@@ -19,10 +19,11 @@ Please move them to that folder before updating.
 
 ## 3DS CFW Update instructions (Manual method)
 1. Download the latest version [here](https://github.com/DS-Homebrew/TWiLightMenu/releases).
-2. Copy `_nds/` and `DSi&3DS - SD card users/_nds/` to the root of your SD, overwriting the `_nds` folder there.
-3. Copy what's in `3DS - CFW users` to the root of your SD.
-4. Delete TWiLight Menu++ from DSiWare Data Management in System Settings. (Skip, if your console is an iQue.)
-5. Install the two CIAs.
+2. Copy `_nds/` and `DSi&3DS - SD card users/_nds/` to the root of your SD, overwriting/merging the `_nds` folder there.
+3. Copy `DSi&3DS - SD card users/boot.nds` to the root of your SD, overwriting the existing file.
+4. Copy what's in `3DS - CFW users` to the root of your SD.
+5. Delete TWiLight Menu++ from DSiWare Data Management in System Settings. (Skip, if your console is an iQue.)
+6. Install the two CIAs.
 
 ## DSiWarehax/Unlaunch Update instructions
 1. Download the latest version [here](https://github.com/DS-Homebrew/TWiLightMenu/releases).
