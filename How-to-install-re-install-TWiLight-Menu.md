@@ -8,6 +8,10 @@ If you are coming from TWLoader, uninstall all of the TWLoader applications usin
 **NOTE for flashcard users:**    
 If you want to use TWL clock speed and/or VRAM boost on your flashcard games, launch your flashcard using TWiLight Menu++ on the console's SD card, with the `SCFG access in Slot-1` setting turned on.
 
+## Re-installing
+1. In `sd:/_nds/` delete `TWiLightMenu` and `nds-bootstrap.ini`.
+2. Proceed with any of the installation steps below.
+
 ## Installing (DSi users with Unlaunch and/or HiyaCFW)
 1. In the 7z file, put the `_nds` folder from the 7z root, in the SD Card root.
 2. Copy `_nds` in `DSi&3DS - SD card users` to the SD root.
