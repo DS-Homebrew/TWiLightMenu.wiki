@@ -12,6 +12,12 @@ Please move them to that folder before updating.
 2. In the .7z file, copy `_nds/`, the folders in `DSi - CFW users/SDNAND root/`, and `DSi&3DS - SD card users/_nds/` to the root of your SD, as well as `DSi&3DS - SD card users/boot.nds`.
    - When copying from `DSi - CFW users/SDNAND root/` click `Replace` on Windows (if asked). On macOS click `Merge` (if `Merge` is not a choice hold alt/option when dragging the folder)
 
+## 3DS CFW Update instructions (via Updater)
+1. Install the updater [here](https://github.com/RocketRobz/TWiLightMenu-Updater/releases) (or with [QR code](https://gbatemp.b-cdn.net/attachments/twlmupdater-qrcode-png.187568/)), if it's not already installed yet.
+2. Launch the updater.
+3. Touch Release next to TWL Menu++. Extraction may take a while.
+4. Do Step 3 again, but for nds-bootstrap.
+
 ## 3DS CFW Update instructions (via Universal-Updater)
 1. Setup [Universal-Updater](https://github.com/Universal-Team/Universal-Updater/releases) for your system (via either installing the 3dsx or cia).
 2. Download the `NTR/TWL` Script. Do so via following the on screen prompts.
