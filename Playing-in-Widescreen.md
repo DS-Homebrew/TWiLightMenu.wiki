@@ -10,7 +10,7 @@ Requires an Old/New Nintendo 3DS or 2DS console.
 6. Rename `TwlBg.cxi` to `Widescreen.cxi`.
 7. In Luma config, enable external FIRMs and modules.
 8. Re-launch TWPatch.
-9. Select a filter of your choice, and press START.
+9. Select a filter of your choice (or select `Nintendo default`), and press START.
 10. In the TWiLight Menu++ settings, switch the page to `Games/Apps settings`, and set `Screen Aspect Ratio` to `16:10`.
 - This can be done per-game as well.
 
