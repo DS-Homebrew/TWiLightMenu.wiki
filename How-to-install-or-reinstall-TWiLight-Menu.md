@@ -44,6 +44,8 @@ If you want to use TWL clock speed and/or VRAM boost on your flashcard games, la
 1. Download the latest version of TWiLight Menu++ from [the releases page](https://github.com/DS-Homebrew/TWiLightMenu/releases).
 2. Copy `_nds/` folder to microSD root.
 3. Copy `_nds/` in `Flashcard users` to microSD root.
+4. Copy `boot_fc.nds` in `Flashcard users` to microSD root.
+5. Rename `boot_fc.nds` to `boot.nds`.
 
 **To autoboot to TWLMenu++**
 1. Extract what's in `Flashcard users/Autoboot/(your flashcard)` to the root of the flashcard's microSD card. (Skip this, if you don't see your flashcard.)
