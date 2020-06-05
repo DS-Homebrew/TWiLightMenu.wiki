@@ -6,7 +6,8 @@ Requires an Old/New Nintendo 3DS or 2DS console.
 1. Download and install [TWPatcher](https://gbatemp.net/threads/twpatcher-ds-i-mode-screen-filters-and-patches.542694/).
 3. Launch TWPatch.
 4. Press X+START to generate a `TwlBg.cxi` file with widescreen.
-5. When it's done, move `TwlBg.cxi` from `sd:/luma/sysmodules/` to `sd:/_nds/TWiLightMenu/TwlBg/`.
+5. When it's done, move `TwlBg.cxi` from `sd:/luma/sysmodules/` to `sd:/_nds/TWiLightMenu/TwlBg/`.    
+(Create the `TwlBg` folder, if it doesn't exist.)
 6. Rename `TwlBg.cxi` to `Widescreen.cxi`.
 7. In Luma config, enable external FIRMs and modules.
 8. Re-launch TWPatch.
