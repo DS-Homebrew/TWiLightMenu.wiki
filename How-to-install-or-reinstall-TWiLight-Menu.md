@@ -57,5 +57,5 @@ If you want to use TWL clock speed and/or VRAM boost on your flashcard games, la
 [R4iDSN/R4 Ultra/R4i Gold RTS](https://www.dropbox.com/s/j8nquh073k9y0h7/DS%20Game%20Forwarder%20pack%20%28R4iDSN%2C%20R4i%20Gold%20RTS%29.7z?dl=1)     
 [SuperCard DSTWO](https://www.dropbox.com/s/pyyg0vq8b0nmhqd/DS%20Game%20Forwarder%20pack%20%28SC%20DSTWO%29.7z?dl=1)
 
-2. Extract what's in "for Slot-1 microSD" to the root of the flashcard's microSD card.
+2. Extract what's in `for Slot-1 microSD` to the root of the flashcard's microSD card.
 3. After this and setting up TWiLight Menu++ on your flashcard, set `Use nds-bootstrap (B4DS)` to `No`, so the flashcard firmware will be used instead of nds-bootstrap.
