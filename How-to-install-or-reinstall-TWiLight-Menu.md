@@ -12,7 +12,7 @@ If you want to use TWL clock speed and/or VRAM boost on your flashcard games, la
 
 ## Uninstalling or Re-installing
 1. In `sd:/_nds/` delete `TWiLightMenu`, `nds-bootstrap`, and `nds-bootstrap.ini`.
-2. Delete the TWiLight Menu++ titles using FBI.
+2. On a Nintendo 3DS Device, delete the TWiLight Menu++ titles using FBI.
 3. To re-install, proceed with any of the installation steps below.
 
 ## Installing (DSi users with Unlaunch and/or HiyaCFW)
