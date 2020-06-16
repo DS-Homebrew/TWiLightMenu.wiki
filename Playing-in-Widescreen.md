@@ -2,17 +2,18 @@ Requires an Old/New Nintendo 3DS or 2DS console.
 
 **Preparation**
 * Make sure Luma's `boot.firm` is on the SD root for this to work.
+* If you used TWiLight Menu++ Updater or Universal-Updater to update, please install the latest TWiLight Menu++ CIAs using FBI.
 
 1. Download and install [TWPatcher](https://gbatemp.net/threads/twpatcher-ds-i-mode-screen-filters-and-patches.542694/).
-3. Launch TWPatch.
-4. Press X+START to generate a `TwlBg.cxi` file with widescreen.
-5. When it's done, move `TwlBg.cxi` from `sd:/luma/sysmodules/` to `sd:/_nds/TWiLightMenu/TwlBg/`.    
+1. Launch TWPatch.
+1. Press X+START to generate a `TwlBg.cxi` file with widescreen.
+1. When it's done, move `TwlBg.cxi` from `sd:/luma/sysmodules/` to `sd:/_nds/TWiLightMenu/TwlBg/`.    
 (Create the `TwlBg` folder, if it doesn't exist.)
-6. Rename `TwlBg.cxi` to `Widescreen.cxi`.
-7. In Luma config, enable external FIRMs and modules.
-8. Re-launch TWPatch.
-9. Select a filter of your choice (or select `Nintendo default`), and press START.
-10. In the TWiLight Menu++ settings, switch the page to `Games/Apps settings`, and set `Screen Aspect Ratio` to `16:10`.
+1. Rename `TwlBg.cxi` to `Widescreen.cxi`.
+1. In Luma config, enable external FIRMs and modules.
+1. Re-launch TWPatch.
+1. Select a filter of your choice (or select `Nintendo default`), and press START.
+1. In the TWiLight Menu++ settings, switch the page to `Games/Apps settings`, and set `Screen Aspect Ratio` to `16:10`.
 - This can be done per-game as well.
 
 You're all done! Enjoy your DS games in widescreen!    
