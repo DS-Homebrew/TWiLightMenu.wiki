@@ -37,8 +37,9 @@ If you want to use TWL clock speed and/or VRAM boost on your flashcard games, la
 3. Copy `_nds` folder to SD root.
 4. Copy the contents of `3DS - CFW users` to anywhere on the SD card.
 5. Copy `_nds` in `DSi&3DS - SD card users` to the SD root.
-6. Copy `boot.nds` in `DSi&3DS - SD card users` to the SD root.
-7. On the 3DS/2DS console, install the two CIAs.
+6. Copy `_nds` in `3DS - CFW users` to the SD root.
+7. Copy `boot.nds` in `DSi&3DS - SD card users` to the SD root.
+8. On the 3DS/2DS console, install the two CIAs.
 
 ## Flashcard instructions
 1. Download the latest version of TWiLight Menu++ from [the releases page](https://github.com/DS-Homebrew/TWiLightMenu/releases).
