@@ -1,5 +1,3 @@
-**PSA: TWiLight Menu++ Updater and Universal Updater cannot currently update TWiLight Menu++. Please manually update it for now.**
-
 **NOTE:** Starting with v6.8.3, DS game saves are stored in a `saves` folder in the exact same location as the DS (`.nds`) ROMs.
 Please move them to that folder before updating.
 
