@@ -14,7 +14,7 @@ If you want to use TWL clock speed and/or VRAM boost on your flashcard games, la
 3. To re-install, proceed with any of the installation steps below.
 
 ## Installing (DSi users with Unlaunch and/or HiyaCFW)
-1. In the 7z file, put the `_nds` folder from the 7z root, in the SD Card root.
+1. In the DSi 7z file, put the `_nds` folder from the 7z root, in the SD Card root.
 2. Copy `_nds` in `DSi&3DS - SD card users` to the SD root.
 3. Extract the `boot.nds` file from the `DSi&3DS - SD card users` folder, to the SD Card root.
 4. Extract what's in `DSi - CFW users/SDNAND root` to the root of your SD card.
@@ -33,7 +33,7 @@ If you want to use TWL clock speed and/or VRAM boost on your flashcard games, la
 
 ## Installing (3DS, Manual method)
 1. Delete the `_nds` folder from the root of your SD card, if it exists
-2. Download the latest version of TWiLight Menu++ from [the releases page](https://github.com/DS-Homebrew/TWiLightMenu/releases).
+2. Download the latest version of TWiLight Menu++ 3DS from [the releases page](https://github.com/DS-Homebrew/TWiLightMenu/releases).
 3. Copy `_nds` folder from the 7z root, to SD root.
 4. Copy the contents of `3DS - CFW users` to anywhere on the SD card.
 5. Copy `_nds` in `DSi&3DS - SD card users` to the SD root.
@@ -42,7 +42,7 @@ If you want to use TWL clock speed and/or VRAM boost on your flashcard games, la
 8. On the 3DS/2DS console, install the two CIAs.
 
 ## Flashcard instructions
-1. Download the latest version of TWiLight Menu++ from [the releases page](https://github.com/DS-Homebrew/TWiLightMenu/releases).
+1. Download the latest version of TWiLight Menu++ Flashcard from [the releases page](https://github.com/DS-Homebrew/TWiLightMenu/releases).
 2. Copy `_nds/` folder from the 7z root, to microSD root.
 3. Copy `_nds/` in `Flashcard users` to microSD root.
 4. Copy `boot_fc.nds` in `Flashcard users` to microSD root.
@@ -53,10 +53,6 @@ If you want to use TWL clock speed and/or VRAM boost on your flashcard games, la
 2. **DS Phat/DS lite users:** Go to settings in the DS menu, and turn on auto-start, so your flashcard will start on boot.
 
 **To run games using your flashcard firmware**
-1. Download a pack for your flashcard:     
-[Original R4/M3 Simply](https://www.dropbox.com/s/ukoh0pizg3e4z0n/TWiLight%20Menu%2B%2B%20-%20Flashcard%20firmware%20for%20Original%20R4%20and%20M3%20Simply.7z?dl=1)     
-[R4iDSN/R4 Ultra/R4i Gold RTS](https://www.dropbox.com/s/j8nquh073k9y0h7/DS%20Game%20Forwarder%20pack%20%28R4iDSN%2C%20R4i%20Gold%20RTS%29.7z?dl=1)     
-[SuperCard DSTWO](https://www.dropbox.com/s/pyyg0vq8b0nmhqd/DS%20Game%20Forwarder%20pack%20%28SC%20DSTWO%29.7z?dl=1)
-
+1. Extract what's in `Flashcard users/Flashcart Loaders/(your flashcard)` to the root of the flashcard's microSD card.
 2. Extract what's in `for Slot-1 microSD` to the root of the flashcard's microSD card.
 3. After this and setting up TWiLight Menu++ on your flashcard, set `Use nds-bootstrap (B4DS)` to `No`, so the flashcard firmware will be used instead of nds-bootstrap.
