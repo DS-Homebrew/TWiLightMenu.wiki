@@ -38,3 +38,4 @@ Please move them to that folder before updating.
 ## Flashcard Update instructions
 1. Download the latest version [here](https://github.com/DS-Homebrew/TWiLightMenu/releases).
 2. In the .7z file, copy `_nds/`, `Flashcard users/_nds/`, and `Flashcard users/boot.nds` to the root of your SD.
+3. If your flashcard can autoboot to TWLMenu++, extract what's in `Flashcard users/Autoboot/(your flashcard)` to the root of the flashcard's microSD card.
