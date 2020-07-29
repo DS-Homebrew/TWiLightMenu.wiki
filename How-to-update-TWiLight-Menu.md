@@ -4,7 +4,7 @@ Please move them to that folder before updating.
 ## Moving from SRLoader or DSiMenu++
 1. Go in `sd:/_nds/`.
 2. Rename `SRLoader` or `DSiMenuPlusPlus` to `TWiLightMenu`.
-3. Delete `53524C41` (and `534C5254`, if exists) at `sd:/title/00030015`.
+3. Delete `53524C41` (and `534C5254` or `534C524E`, if exists) at `sd:/title/00030015`.
 4. Continue with your preferred instructions below.
 
 ## DSi CFW Update instructions
