@@ -7,7 +7,7 @@ Requires an Old/New Nintendo 3DS or 2DS console.
 1. Download [TWPatch](https://puu.sh/G8sEO/87b4c649e3.cia) ([GBATemp thread](https://gbatemp.net/threads/twpatcher-ds-i-mode-screen-filters-and-patches.542694/)).
 1. Install the CIA.
 1. Launch TWPatch.
-1. By default, the widescreen image will not be horizontally-filtered.    To fix that, hold Y and press B, then select GPU scaling, and press B.
+1. By default, the widescreen image will not be horizontally filtered.    To fix that, hold Y and press B, then select GPU scaling, and press B.
 1. Press X+START to generate a `TwlBg.cxi` file with widescreen.
 1. When it's done, move `TwlBg.cxi` from `sd:/luma/sysmodules/` to `sd:/_nds/TWiLightMenu/TwlBg/`.    
 (Create the `TwlBg` folder, if it doesn't exist.)
