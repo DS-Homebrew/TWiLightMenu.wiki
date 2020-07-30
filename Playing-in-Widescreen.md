@@ -4,7 +4,8 @@ Requires an Old/New Nintendo 3DS or 2DS console.
 * Make sure Luma's `boot.firm` is on the SD root for this to work.
 * If you used TWiLight Menu++ Updater or Universal-Updater to update, please install the latest TWiLight Menu++ CIAs using FBI.
 
-1. Download and install [TWPatcher](https://puu.sh/G8sEO/87b4c649e3.cia) ([GBATemp thread](https://gbatemp.net/threads/twpatcher-ds-i-mode-screen-filters-and-patches.542694/)).
+1. Download [TWPatch](https://puu.sh/G8sEO/87b4c649e3.cia) ([GBATemp thread](https://gbatemp.net/threads/twpatcher-ds-i-mode-screen-filters-and-patches.542694/)).
+1. Install the CIA.
 1. Launch TWPatch.
 1. By default, the widescreen image will not be horizontally-filtered.    To fix that, hold Y and press B, then select GPU scaling, and press B.
 1. Press X+START to generate a `TwlBg.cxi` file with widescreen.
