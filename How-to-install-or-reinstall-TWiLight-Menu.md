@@ -6,12 +6,27 @@ If it's already turned off when corruption happened, then it's due to an issue w
 If you are coming from TWLoader, uninstall all of the TWLoader applications using a CIA manager (for example, FBI)
 
 **NOTE for flashcard users:**    
-If you want to use TWL clock speed and/or VRAM boost on your flashcard games, launch your flashcard using TWiLight Menu++ on the console's SD card, with the `SCFG access in Slot-1` setting turned on.
+If you want to use TWL clock speed and/or VRAM boost on your flashcard games, as well as accessing the console's SD card, launch your flashcard using TWiLight Menu++ on the console's SD card, with the `SCFG access in Slot-1` setting turned on.
 
 ## Uninstalling or Re-installing
 1. In `sd:/_nds/` delete `TWiLightMenu`, `nds-bootstrap`, and `nds-bootstrap.ini`.
 2. On a Nintendo 3DS Device, delete the TWiLight Menu++ titles using FBI.
 3. To re-install, proceed with any of the installation steps below.
+
+## Flashcard instructions
+1. Download the latest version of TWiLight Menu++ Flashcard from [the releases page](https://github.com/DS-Homebrew/TWiLightMenu/releases).
+1. In the 7z file, put the `_nds` folder in the SD Card root.
+1. Put the `boot.nds` file in the SD Card root.
+1. Put the `roms` folder in the SD Card root.
+
+**To autoboot to TWLMenu++**
+1. Extract what's in `Autoboot/(your flashcard)` to the root of the flashcard's microSD card. (Skip this, if you don't see your flashcard.)
+2. **DS Phat/DS lite users:** Go to settings in the DS menu, and turn on auto-start, so your flashcard will start on boot.
+
+**To run games using your flashcard firmware**
+1. Extract what's in `Flashcart Loader/(your flashcard)` to the root of the flashcard's microSD card.
+2. Extract what's in `for Slot-1 microSD` to the root of the flashcard's microSD card.
+3. After this and setting up TWiLight Menu++ on your flashcard, set `Use nds-bootstrap (B4DS)` to `No`, so the flashcard firmware will be used instead of nds-bootstrap.
 
 ## Installing (DSi)
 1. Download the latest version of TWiLight Menu++ DSi from [the releases page](https://github.com/DS-Homebrew/TWiLightMenu/releases).
@@ -40,18 +55,3 @@ If you want to use TWL clock speed and/or VRAM boost on your flashcard games, la
 1. Put the `roms` folder in the SD Card root.
 1. Put the two CIA files in the SD Card root.
 1. On the 3DS/2DS console, install the two CIAs.
-
-## Flashcard instructions
-1. Download the latest version of TWiLight Menu++ Flashcard from [the releases page](https://github.com/DS-Homebrew/TWiLightMenu/releases).
-1. In the 7z file, put the `_nds` folder in the SD Card root.
-1. Put the `boot.nds` file in the SD Card root.
-1. Put the `roms` folder in the SD Card root.
-
-**To autoboot to TWLMenu++**
-1. Extract what's in `Autoboot/(your flashcard)` to the root of the flashcard's microSD card. (Skip this, if you don't see your flashcard.)
-2. **DS Phat/DS lite users:** Go to settings in the DS menu, and turn on auto-start, so your flashcard will start on boot.
-
-**To run games using your flashcard firmware**
-1. Extract what's in `Flashcart Loader/(your flashcard)` to the root of the flashcard's microSD card.
-2. Extract what's in `for Slot-1 microSD` to the root of the flashcard's microSD card.
-3. After this and setting up TWiLight Menu++ on your flashcard, set `Use nds-bootstrap (B4DS)` to `No`, so the flashcard firmware will be used instead of nds-bootstrap.
