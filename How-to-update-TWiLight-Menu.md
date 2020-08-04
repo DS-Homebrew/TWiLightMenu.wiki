@@ -31,5 +31,6 @@ Please move them to that folder before updating.
 1. Download the latest version [here](https://github.com/DS-Homebrew/TWiLightMenu/releases).
 1. In the .7z file, copy `_nds/` and `boot.nds` to the root of your SD.
 1. Copy the two CIAs to the root of your SD.
-1. Use FBI to delete the TWiLight Menu++ titles.
+1. Go into `System Settings` -> `Data Management` -> `DSiWare`, and delete TWiLight Menu++.
+1. Use FBI to delete the remaining TWiLight Menu++ title.
 1. Install the two CIAs.
