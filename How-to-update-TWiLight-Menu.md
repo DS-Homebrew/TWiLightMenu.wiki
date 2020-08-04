@@ -14,7 +14,8 @@ Please move them to that folder before updating.
 
 ## DSi Update instructions
 1. Download the latest version [here](https://github.com/DS-Homebrew/TWiLightMenu/releases).
-2. In the .7z file, copy `_nds/` and `boot.nds` to the root of your SD.
+1. In the .7z file, copy `_nds/` and `boot.nds` to the root of your SD.
+1. (HiyaCFW users) Extract what's in the `SDNAND root` folder, to the root of your SD card.
 
 ## 3DS CFW Update instructions (via Updater)
 1. Install the updater [here](https://github.com/RocketRobz/TWiLightMenu-Updater/releases) (or with [QR code](https://gbatemp.b-cdn.net/attachments/twlmupdater-qrcode-png.187568/)), if it's not already installed yet.
