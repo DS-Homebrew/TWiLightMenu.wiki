@@ -1,7 +1,7 @@
 If you're using a DSi console, you should already be able to launch those apps.    
 Otherwise, proceed below.
 
-1. Find CIAs of DS Download Play and Pictochat around the internet, and download them.
+1. Find CIAs of DS Download Play and Pictochat.
 2. Open a hex editor, and open the CIAs in the hex editor.
 3. Select a block of 0x3900, then delete.     
 Do this for both CIAs.
