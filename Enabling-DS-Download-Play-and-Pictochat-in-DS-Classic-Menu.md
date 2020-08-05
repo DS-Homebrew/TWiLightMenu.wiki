@@ -3,7 +3,7 @@ Otherwise, proceed below.
 
 1. Find CIAs of DS Download Play and Pictochat.
 2. Open a hex editor, and open the CIAs in the hex editor.
-3. Select a block of 0x3900, then delete.     
+3. Select a block of 0x3900, starting at offset 0, then delete.     
 Do this for both CIAs.
 4. Make sure these are written at offset 0C in the first row:    
 -Download Play: `HNDA`    
