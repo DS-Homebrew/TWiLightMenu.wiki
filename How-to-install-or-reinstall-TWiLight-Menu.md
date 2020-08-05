@@ -34,7 +34,7 @@ If you want to use TWL clock speed and/or VRAM boost on your flashcard games, as
 1. Put the `boot.nds` file in the SD Card root.
 1. Put the `roms` folder in the SD Card root.
 1. (HiyaCFW users) Extract what's in the `SDNAND root` folder, to the root of your SD card.
-1. (Unlaunch users without HiyaCFW) In Unlaunch menu, go to options, and set the `No button` option to `TWiLight Menu++` (showing `boot.nds` on the bottom).
+1. (Unlaunch users without HiyaCFW) In Unlaunch menu, go to options, and set the `No button` option to `TWLMENUPP` (showing `boot.nds` on the bottom).
 
 ## Installing (3DS, via Updater)
 1. Install the updater [here](https://github.com/RocketRobz/TWiLightMenu-Updater/releases) (or with [QR code](https://gbatemp.b-cdn.net/attachments/twlmupdater-qrcode-png.187568/)).
