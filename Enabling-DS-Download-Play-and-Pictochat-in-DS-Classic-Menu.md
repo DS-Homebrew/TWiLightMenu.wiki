@@ -7,6 +7,6 @@ Otherwise, proceed below.
 Do this for both CIAs.
 4. Make sure these are written at offset 0C in the first row:    
 -Download Play: `HNDA`    
--Pictochat: `HNEA` (replacing `A3SS`)     
+-Pictochat: `HNEA` (replacing `A3SS` or other different TID)     
 Doing this will fix communication errors.
 5. Save DLP as `dlplay.nds`, and Pictochat as `pictochat.nds`, both at `sd:/_nds/`.
