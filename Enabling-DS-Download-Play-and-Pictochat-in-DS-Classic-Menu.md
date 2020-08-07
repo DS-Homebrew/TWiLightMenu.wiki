@@ -4,10 +4,10 @@ Otherwise, if you have a 3DS, proceed below.
 In GodMode9:
 - Press R+A on SYSNAND TWLN.
 - Select `Search for titles`.
-- Select `DS Download Play (NTR-HDNA).tmd`.
+- Select `DS Download Play (NTR-HNDA).tmd`.
 - Select `TMD file options...`.
 - Select `Dump CXI/NDS file`.
-- Done. It should be under `sdmc:/gm9/out/`, as `DS Download Play (NTR-HDNA).nds`.
+- Done. It should be under `sdmc:/gm9/out/`, as `DS Download Play (NTR-HNDA).nds`.
 
 Copy to `sd:/_nds/`, and rename to `dlplay.nds`.
 
