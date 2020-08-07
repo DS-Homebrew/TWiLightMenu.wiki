@@ -1,12 +1,16 @@
 If you're using a DSi console, you should already be able to launch those apps.    
-Otherwise, proceed below.
+Otherwise, if you have a 3DS, proceed below.
 
-1. Find CIAs of DS Download Play and Pictochat.
-2. Open a hex editor, and open the CIAs in the hex editor.
-3. Select a block of 0x3900, starting at offset 0, then delete.     
-Do this for both CIAs.
-4. Make sure these are written at offset 0C in the first row:    
--Download Play: `HNDA`    
--Pictochat: `HNEA` (replacing `A3SS` or other different TID)     
-Doing this will fix communication errors.
-5. Save DLP as `dlplay.nds`, and Pictochat as `pictochat.nds`, both at `sd:/_nds/`.
+In GodMode9:
+- Press R+A on SYSNAND TWLN.
+- Select `Search for titles`.
+- Select DS Download Play.
+- Select `TMD file options...`.
+- Select `Dump CXI/NDS file`.
+- Done. It should be under `sdmc:/gm9/out/`.
+
+Copy to `sd:/_nds/`, and rename to `dlplay.nds`
+
+To run Pictochat on 3DS (DSi required):
+- Copy `pictochat.nds` from `sd:/_nds/` on the DSi SD card, on the 3DS SD card, also in `sd:/_nds/`.
+You must first access the DS Classic Menu in TWiLight Menu++ on the DSi.
