@@ -8,7 +8,8 @@ In GodMode9:
 - Select `TMD file options...`.
 - Select `Dump CXI/NDS file`.
 - Done. It should be under `sdmc:/gm9/out/`, as `DS Download Play (NTR-HDNA).nds`.
-- Copy to `sd:/_nds/`, and rename to `dlplay.nds`.
+
+Copy to `sd:/_nds/`, and rename to `dlplay.nds`.
 
 The above steps will increase DLP boot speed.
 
