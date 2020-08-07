@@ -9,7 +9,9 @@ In GodMode9:
 - Select `Dump CXI/NDS file`.
 - Done. It should be under `sdmc:/gm9/out/`.
 
-Copy to `sd:/_nds/`, and rename to `dlplay.nds`
+Copy to `sd:/_nds/`, and rename to `dlplay.nds`.
+
+The above steps will increase DLP boot speed.
 
 To run Pictochat on 3DS (DSi required):
 - Copy `pictochat.nds` from `sd:/_nds/` on the DSi SD card, on the 3DS SD card, also in `sd:/_nds/`.
