@@ -25,8 +25,7 @@ If you want to use TWL clock speed and/or VRAM boost on your flashcard games, as
 
 **To run games using your flashcard firmware**
 1. Extract what's in `Flashcart Loader/(your flashcard)` to the root of the flashcard's microSD card.
-2. Extract what's in `for Slot-1 microSD` to the root of the flashcard's microSD card.
-3. After this and setting up TWiLight Menu++ on your flashcard, set `Use nds-bootstrap (B4DS)` to `No`, so the flashcard firmware will be used instead of nds-bootstrap.
+1. After this and setting up TWiLight Menu++ on your flashcard, set `Use nds-bootstrap (B4DS)` to `No`, so the flashcard firmware will be used instead of nds-bootstrap.
 
 ## Installing (DSi)
 1. Download the latest version of TWiLight Menu++ DSi from [the releases page](https://github.com/DS-Homebrew/TWiLightMenu/releases).
