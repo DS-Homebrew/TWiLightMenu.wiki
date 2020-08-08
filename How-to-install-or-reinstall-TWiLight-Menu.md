@@ -5,9 +5,6 @@ If it's already turned off when corruption happened, then it's due to an issue w
 **NOTE for 3DS/2DS users:**    
 If you are coming from TWLoader, uninstall all of the TWLoader applications using a CIA manager (for example, FBI)
 
-**NOTE for flashcard users:**    
-If you want to use TWL clock speed and/or VRAM boost on your flashcard games, as well as accessing the console's SD card, launch your flashcard using TWiLight Menu++ on the console's SD card, with the `SCFG access in Slot-1` setting turned on.
-
 ## Uninstalling or Re-installing
 1. In `sd:/_nds/` delete `TWiLightMenu`, `nds-bootstrap`, and `nds-bootstrap.ini`.
 2. On a Nintendo 3DS Device, delete the TWiLight Menu++ titles using FBI.
