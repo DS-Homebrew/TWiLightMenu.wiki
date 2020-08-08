@@ -18,6 +18,7 @@ If you want to use TWL clock speed and/or VRAM boost on your flashcard games, as
 1. In the 7z file, put the `_nds` folder in the SD Card root.
 1. Put the `boot.nds` file in the SD Card root.
 1. Put the `roms` folder in the SD Card root.
+1. **DSi/3DS users:** Run TWLMenu++ on the console's SD card, and turn on `SCFG access in Slot-1`. You'll be able to use TWL clock speed and/or VRAM boost on your flashcard games, as well as accessing the console's SD card, as a result.
 
 **To run games using your flashcard firmware**
 1. Extract what's in `Flashcart Loader/(your flashcard)` to the root of the flashcard's microSD card.
@@ -26,7 +27,8 @@ For these flashcards: `R4i-SDHC, r4isdhc.com cards, r4isdhc.hk cards, R4i SDHC U
 
 **To autoboot to TWLMenu++**
 1. Extract what's in `Autoboot/(your flashcard)` to the root of the flashcard's microSD card. (Skip this, if you don't see your flashcard.)
-2. **DS Phat/DS lite users:** Go to settings in the DS menu, and turn on auto-start, so your flashcard will start on boot.
+1. **DS Phat/DS lite users:** Go to settings in the DS menu, and turn on auto-start, so your flashcard will start on boot.
+1. **DSi/3DS users:** Run TWLMenu++ on the console's SD card, and turn on `Auto-start Slot-1`.
 
 ## Installing (DSi)
 1. Download the latest version of TWiLight Menu++ DSi from [the releases page](https://github.com/DS-Homebrew/TWiLightMenu/releases).
