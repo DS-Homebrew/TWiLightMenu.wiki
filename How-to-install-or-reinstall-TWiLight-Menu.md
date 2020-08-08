@@ -19,13 +19,14 @@ If you want to use TWL clock speed and/or VRAM boost on your flashcard games, as
 1. Put the `boot.nds` file in the SD Card root.
 1. Put the `roms` folder in the SD Card root.
 
+**To run games using your flashcard firmware**
+1. Extract what's in `Flashcart Loader/(your flashcard)` to the root of the flashcard's microSD card.
+For these flashcards: `R4i-SDHC, r4isdhc.com cards, r4isdhc.hk cards, R4i SDHC Upgrade Revolution, R4DSiXL3D, R4i Advance, R4-IIIi, R4 SDHC Revolution, R4(i) Pocket, R4i Gold (v1.4.1) (3DS) & R4xDS`, download YSMenu [here](https://gbatemp.net/threads/retrogamefan-updates-releases.267243/).
+1. After this and setting up TWiLight Menu++ on your flashcard, set `Use nds-bootstrap (B4DS)` to `No`, so the flashcard firmware will be used instead of nds-bootstrap.
+
 **To autoboot to TWLMenu++**
 1. Extract what's in `Autoboot/(your flashcard)` to the root of the flashcard's microSD card. (Skip this, if you don't see your flashcard.)
 2. **DS Phat/DS lite users:** Go to settings in the DS menu, and turn on auto-start, so your flashcard will start on boot.
-
-**To run games using your flashcard firmware**
-1. Extract what's in `Flashcart Loader/(your flashcard)` to the root of the flashcard's microSD card.
-1. After this and setting up TWiLight Menu++ on your flashcard, set `Use nds-bootstrap (B4DS)` to `No`, so the flashcard firmware will be used instead of nds-bootstrap.
 
 ## Installing (DSi)
 1. Download the latest version of TWiLight Menu++ DSi from [the releases page](https://github.com/DS-Homebrew/TWiLightMenu/releases).
