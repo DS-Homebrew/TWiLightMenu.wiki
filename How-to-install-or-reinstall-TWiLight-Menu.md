@@ -35,7 +35,7 @@ For these flashcards: `R4i-SDHC, r4isdhc.com cards, r4isdhc.hk cards, R4i SDHC U
 1. In the 7z file, put the `_nds` folder in the SD Card root.
 1. Put the `boot.nds` file in the SD Card root.
 1. Put the `roms` folder in the SD Card root.
-1. (HiyaCFW users) Extract what's in the `SDNAND root` folder, to the root of your SD card.
+1. (HiyaCFW users) Put the `title` folder in the SD Card root.
 1. (Unlaunch users without HiyaCFW) In Unlaunch menu, go to options, and set the `No button` option to `TWLMENUPP` (showing `boot.nds` on the bottom).
 
 ## Installing (3DS, via Updater)
