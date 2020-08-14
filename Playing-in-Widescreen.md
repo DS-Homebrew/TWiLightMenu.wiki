@@ -20,7 +20,7 @@ Requires an Old/New Nintendo 3DS or 2DS console.
 
 You're all done! Enjoy your DS games in widescreen!    
 **NOTE:**
-When launching a game in widescreen, the horizontal pixels will not have a filter applied. This is normal (at least for now).    
-Also, Do not hold `START` or `SELECT` when launching TWLMenu++, if you don't want widescreen to look glitched.
+Do not hold `START` or `SELECT` when launching TWLMenu++, if you don't want widescreen to look glitched.     
+Also, if you don't see the screen aspect ratio setting, wait for RTCom-activated widescreen to be released.
 
 Not every game is widescreen compatible. [We have created a list of games with widescreen](https://github.com/DS-Homebrew/TWiLightMenu/blob/master/7zfile/3DS%20-%20CFW%20users/Games%20supported%20with%20widescreen.txt)
