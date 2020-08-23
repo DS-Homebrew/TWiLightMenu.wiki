@@ -2,6 +2,12 @@
 A: TWL_FIRM might've somehow got corrupted.
 Follow this guide to fix the issue: https://3ds.hacks.guide/troubleshooting#dsi--ds-functionality-is-broken-after-completing-the-guide
 
+## Q: I get a white screen when booting TWiLight Menu++. How do I fix this?    
+A: 
+- First, try putting the console in sleep mode (e.g. closing the console's lid, or pressing the sleep button on the O2DS), then wake up the console from it.
+- If that doesn't work, format your SD card to FAT32 with 32kb cluster/allocation size.
+- If that also doesn't work, try a different SD card.
+
 ## Q: Why do I get a white screen when trying to load a game from SD Card?    
 A: 
 - First, check [the nds-bootstrap compatibility list](https://docs.google.com/spreadsheets/d/1LRTkXOUXraTMjg1eedz_f7b5jiuyMv2x6e_jY_nyHSc/htmlview#gid=0) and make sure your game is compatible.
