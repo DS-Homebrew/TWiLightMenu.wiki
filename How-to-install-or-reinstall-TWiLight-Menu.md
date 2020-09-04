@@ -39,7 +39,9 @@ For these flashcards: `R4i-SDHC, r4isdhc.com cards, r4isdhc.hk cards, R4i SDHC U
 1. (Unlaunch users without HiyaCFW) In Unlaunch menu, go to options, and set the `No button` option to `TWLMENUPP` (showing `boot.nds` on the bottom).
 
 ## Installing (3DS, via Updater)
-1. Install the updater [here](https://github.com/RocketRobz/TWiLightMenu-Updater/releases) (or with [QR code](https://gbatemp.b-cdn.net/attachments/twlmupdater-qrcode-png.187568/)).
+![](https://db.universal-team.net/assets/images/qr/twilightmenu-updater.cia.png)
+
+1. Scan the above QR code via FBI to install the latest version of TWiLight Menu++ updater (or [manually download the homebrew from Universal DB](https://db.universal-team.net/3ds/twilight-menu-updater.html)).
 2. Launch the updater.
 3. Touch Release next to TWL Menu++. Extraction may take a while.
 4. Do Step 3 again, but for nds-bootstrap.
