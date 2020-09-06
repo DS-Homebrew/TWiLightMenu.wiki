@@ -16,7 +16,7 @@ Requires an Old/New Nintendo 3DS or 2DS console.
 1. Re-launch TWPatch.
 1. Select a filter of your choice (or select `Nintendo default`), and press START.
 1. In the TWiLight Menu++ settings, switch the page to `Games/Apps settings`, and set `Screen Aspect Ratio` to `16:10`.
-- This can be done per-game as well.
+   - This can be done per-game as well.
 
 You're all done! Enjoy your DS games in widescreen!    
 **NOTE:**
