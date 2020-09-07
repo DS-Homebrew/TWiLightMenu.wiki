@@ -11,7 +11,7 @@ Requires an Old/New Nintendo 3DS or 2DS console.
 1. Hold Y and press B.
 1. Select `GPU scale test`, and press B. (Ignore health hazard warning.)
 1. Press X+START to generate a `TwlBg.cxi` file with widescreen.
-1. In the TWiLight Menu++ settings, switch the page to `Games/Apps settings`, and set `Screen Aspect Ratio` to `16:10`.
+1. In the TWiLight Menu++ settings, switch the page to `Misc settings`, and set `Screen Aspect Ratio` to `16:10`.
    - This can be done per-game as well.
 
 You're all done! Enjoy your DS games in widescreen!    
