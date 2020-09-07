@@ -8,8 +8,8 @@ Requires an Old/New Nintendo 3DS or 2DS console.
 1. In Luma config, enable external FIRMs and modules.
 1. Install the TWPatch CIA.
 1. Launch TWPatch.
-1. By default, the widescreen image will not be horizontally filtered.    To fix that, hold Y and press B, then select `GPU scale test`, and press B. (Ignore health hazard warning.)
-1. Press X+START to generate a `TwlBg.cxi` file with widescreen.
+1. Hold Y and press B, then select both widescreen and `GPU scale test`, and press B. (Ignore health hazard warning.)
+1. Press START to generate a `TwlBg.cxi` file with widescreen.
 1. In the TWiLight Menu++ settings, switch the page to `Games/Apps settings`, and set `Screen Aspect Ratio` to `16:10`.
    - This can be done per-game as well.
 
