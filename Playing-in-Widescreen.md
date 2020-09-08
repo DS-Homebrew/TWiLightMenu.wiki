@@ -17,6 +17,7 @@ Requires an Old/New Nintendo 3DS or 2DS console.
 You're all done! Enjoy your DS games in widescreen!    
 **NOTE:**
 Do not hold `START` or `SELECT` when launching TWLMenu++, if you don't want widescreen to look glitched.     
-Also, if you don't see the screen aspect ratio setting, wait for RTCom-activated widescreen to be released.
+If the top screen isn't filled with only 8px left/right bars, then try redoing TWPatch steps, and keep trying, if still no effect.     
+If you don't see the screen aspect ratio setting, wait for RTCom-activated widescreen to be released.
 
 Not every game is widescreen compatible. [We have created a list of games with widescreen](https://github.com/DS-Homebrew/TWiLightMenu/blob/master/7zfile/3DS%20-%20CFW%20users/Games%20supported%20with%20widescreen.txt)
