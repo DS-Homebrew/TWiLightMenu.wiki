@@ -21,7 +21,7 @@ If you are coming from TWLoader, uninstall all of the TWLoader applications usin
 1. Extract what's in `Flashcart Loader/(your flashcard)` to the root of the flashcard's microSD card.
 
 
-For these flashcards: `R4i-SDHC, r4isdhc.com cards, r4isdhc.hk cards, R4i SDHC Upgrade Revolution, R4DSiXL3D, R4i Advance, R4-IIIi, R4 SDHC Revolution, R4(i) Pocket, R4i Gold (v1.4.1) (3DS) & R4xDS`, download YSMenu [here](https://gbatemp.net/threads/retrogamefan-updates-releases.267243/). Make sure you have `YSMenu.nds` on the flashcard SD root.
+For these flashcards: `R4i-SDHC, r4isdhc.com cards, r4isdhc.hk cards, R4i SDHC Upgrade Revolution, R4DSiXL3D, R4i Advance, R4-IIIi, R4 SDHC Revolution, R4(i) Pocket, R4i Gold (v1.4.1) (3DS) & R4xDS`, download YSMenu [here](https://gbatemp.net/threads/retrogamefan-updates-releases.267243/). Make sure you have `YSMenu.nds` and `TTMenu` folder (renamed from `YSMenu`, if existed) on the flashcard SD root.
 
 2. After this and setting up TWiLight Menu++ on your flashcard, set `Use nds-bootstrap (B4DS)` to `No`, so the flashcard firmware will be used instead of nds-bootstrap.
 
