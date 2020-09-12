@@ -1,22 +1,22 @@
 <details>
 <summary><strong>Installing</strong></summary>
 
-- [Flashcard](installing-%7C-flashcard)
-- [DSi](installing-%7C-dsi)
-- [3DS](installing-%7C-3ds)
-   - [Universal-Updater](installing-%7C-3ds-%7C-universal-updater)
-   - [Manual](installing-%7C-3ds-%7C-manual)
+- [Flashcard](installing-%28flashcard%29)
+- [DSi](installing-%28dsi%29)
+- [3DS](installing-%283ds%29)
+   - [Universal-Updater](installing-%283ds,-universal-updater%29)
+   - [Manual](installing-%283ds,-manual%29)
 
 </details>
 
 <details>
 <summary><strong>Updating</strong></summary>
 
-- [Flashcard](updating-%7C-flashcard)
-- [DSi](updating-%7C-dsi)
-- [3DS](updating-%7C-3ds)
-   - [Universal-Updater](updating-%7C-3ds-%7C-universal-updater)
-   - [Manual](updating-%7C-3ds-%7C-manual)
+- [Flashcard](updating-%28flashcard%29)
+- [DSi](updating-%28dsi%29)
+- [3DS](updating-%283ds%29)
+   - [Universal-Updater](updating-%283ds,-universal-updater%29)
+   - [Manual](updating-%283ds,-manual%29)
 
 </details>
 
