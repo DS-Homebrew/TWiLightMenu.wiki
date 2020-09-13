@@ -10,14 +10,13 @@ Requires an Old/New Nintendo 3DS or 2DS console.
 1. Launch TWPatch.
 1. Hold Y and press B.
 1. Select `GPU scale test`, and press B. (Ignore health hazard warning.)
-1. Press X+START to generate a `TwlBg.cxi` file with widescreen.
+1. Press X+START to generate a `TwlBg.cxi` file with widescreen. (If the top screen doesn't indicate that wide patch is enabled, start from step 3 again.)
 1. In the TWiLight Menu++ settings, switch the page to `Misc settings`, and set `Screen Aspect Ratio` to `16:10`.
    - This can be done per-game as well.
 
 You're all done! Enjoy your DS games in widescreen!    
 **NOTE:**
 Do not hold `START` or `SELECT` when launching TWLMenu++, if you don't want widescreen to look glitched.     
-If the top screen isn't filled with only 8px left/right bars, then try redoing TWPatch steps, and keep trying, if still no effect.     
 If you don't see the screen aspect ratio setting, wait for RTCom-activated widescreen to be released.
 
 Not every game is widescreen compatible. [We have created a list of games with widescreen](https://github.com/DS-Homebrew/TWiLightMenu/blob/master/7zfile/3DS%20-%20CFW%20users/Games%20supported%20with%20widescreen.txt)
