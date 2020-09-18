@@ -11,4 +11,4 @@ If you can switch between the SD and flashcard contents in TWLMenu++, and if the
 
 1. Go into TWLMenu++ Settings
 1. Select `Update TWiLight Menu++`
-1. Select `Console microSD > Slot-1 microSD`
+1. Select `Console (micro)SD > Slot-1 microSD`
