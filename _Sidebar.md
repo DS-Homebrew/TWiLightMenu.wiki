@@ -34,7 +34,7 @@
 - [FAQ](faqs-&-troubleshooting)
 - [Getting box art](how-to-get-box-art-(game-covers))
 - [Widescreen setup](playing-in-widescreen)
-- [Download Play / Pictochat in DS Classic Menu](https://github.com/Epicpkmn11/TWiLightMenu/wiki/Enabling-DS-Download-Play-and-Pictochat-in-DS-Classic-Menu)
+- [Download Play / Pictochat in DS Classic Menu](Enabling-DS-Download-Play-and-Pictochat-in-DS-Classic-Menu)
 - [Creating RAM disks](creating-a-ram-disk-for-homebrew)
 - [Custom Boot Splashes](Custom-boot-splash)
 
