@@ -1,7 +1,3 @@
-### PSA: This is currently a nightly-exclusive feature. It will be in the next release, but it is not in the current one.
-
-**Please do not link to this page until the next TWiLight Menu++ version releases**
-
 You can use custom GIF files to have custom splash screens while booting TWiLight Menu++. They need to be named `splashtop.gif`  and `splashbottom.gif` and be in `sd:/_nds/TWiLightMenu/extras`, then set `DSi Splash Screen` to `Custom` in TWiLight Menu++ settings.
 
 Most GIF files up to 256x192 should work, with a few exceptions:
