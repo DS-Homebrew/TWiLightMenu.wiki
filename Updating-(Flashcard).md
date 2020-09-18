@@ -4,7 +4,7 @@
 1. Copy the `_nds` folder to your flashcard's microSD card root
 1. Copy the `BOOT.NDS` file to your flashcard's microSD card root
 
-### More steps for the DSi/3DS (micro)SD Card side
+### More steps for the DSi/3DS SD Card side
 
 If you can switch between the SD and flashcard contents in TWLMenu++, and if the flashcard TWLMenu++ is on v16.3.0 or later, please follow these steps.
 
