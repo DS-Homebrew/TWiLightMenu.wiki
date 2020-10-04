@@ -28,7 +28,7 @@ For these flashcards:
 2. Set `Use nds-bootstrap (B4DS)` to `No`, so the flashcard firmware will be used instead of nds-bootstrap
 
 ### Autobooting TWLiLight Menu++
-1. Extract the contents of `Autoboot/(your flashcard)` to the root of the flashcard's microSD card
+1. Extract the content(s) of `Autoboot/(your flashcard)` to the root of the flashcard's microSD card
    - Skip this, if you don't see your flashcard
 1. ...
    - **DS Phat/DS Lite users:** Go to settings in the DS menu, and turn on auto-start, so your flashcard will start on boot
