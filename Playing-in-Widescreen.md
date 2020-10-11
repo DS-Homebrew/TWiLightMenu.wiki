@@ -17,6 +17,7 @@ Requires an Old/New Nintendo 3DS or 2DS console.
    - This can be done per-game as well.
 
 You're all done! Enjoy your DS games in widescreen!    
+
 **NOTE1**: Every game/app in DS(i) mode will run in widescreen, even the games that aren't compatible with widescreen.
 For this to be fixed so only the widescreen-compatible games run in widescreen, wait for RTCom-activated widescreen to be released.
 **NOTE2:**
