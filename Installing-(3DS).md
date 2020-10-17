@@ -1,3 +1,5 @@
+## The TWiLight Menu++ Updater is currently not working, please follow the [Universal-Updater instructions](https://github.com/DS-Homebrew/TWiLightMenu/wiki/installing-%283ds,-universal-updater%29) instead
+
 ### Requirements
 
 * The latest version of [FBI](https://github.com/Steveice10/FBI/releases)
