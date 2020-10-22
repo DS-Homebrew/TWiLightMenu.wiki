@@ -1,5 +1,3 @@
-## The TWiLight Menu++ Updater is currently not working, please follow the [Universal-Updater instructions](https://github.com/DS-Homebrew/TWiLightMenu/wiki/updating-%283ds,-universal-updater%29) instead
-
 ### Updating
 1. Launch the TWiLight Menu++ Updater
    - If you don't have it, follow the [installing](installing-%7C-3ds) instructions
