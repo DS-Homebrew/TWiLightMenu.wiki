@@ -36,6 +36,7 @@
 - [Widescreen setup](playing-in-widescreen)
 - [Download Play / Pictochat in DS Classic Menu](Enabling-DS-Download-Play-and-Pictochat-in-DS-Classic-Menu)
 - [Creating RAM disks](creating-a-ram-disk-for-homebrew)
-- [Custom Boot Splashes](Custom-boot-splash)
+- [Custom Boot Splashes](custom-boot-splash)
+- [Custom Unlaunch backgrounds](how-to-make-custom-unlaunch-backgrounds)
 
 </details>
