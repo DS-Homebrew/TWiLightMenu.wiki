@@ -21,9 +21,11 @@
 </details>
 
 <details>
-<summary><strong>Skinning</strong></summary>
+<summary><strong>Customization</strong></summary>
 
-- [DSi / 3DS themes](how-to-create-DSi-3DS-skins)
+- [Boot Splashes](custom-boot-splash)
+- [Unlaunch Backgrounds](how-to-make-custom-unlaunch-backgrounds)
+- [Skins for Nintendo DSi / Nintendo 3DS themes](how-to-create-DSi-3DS-skins)
    - [Custom Music / SFX](adding-custom-music-sfx)
 
 </details>
@@ -36,7 +38,5 @@
 - [Widescreen setup](playing-in-widescreen)
 - [Download Play / Pictochat in DS Classic Menu](Enabling-DS-Download-Play-and-Pictochat-in-DS-Classic-Menu)
 - [Creating RAM disks](creating-a-ram-disk-for-homebrew)
-- [Custom Boot Splashes](custom-boot-splash)
-- [Custom Unlaunch backgrounds](how-to-make-custom-unlaunch-backgrounds)
 
 </details>
