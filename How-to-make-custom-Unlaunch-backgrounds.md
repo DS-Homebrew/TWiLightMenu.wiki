@@ -23,7 +23,7 @@ As the GIF's palette is loaded to the same area of VRAM as the text palettes it 
    - If it gives any warnings, click the accept button
 7. In the next popup, disable the `GIF comment` and click `Export`
 8. Check the size of the exported file, if it's 15,472 bytes or less, then skip to step 13
-9. If your GIF is too large, then using either [gifsicle](https://ezgif.com/optimize) or [ezgif.com](https://ezgif.com/optimize) you can try optimizing it
+9. If your GIF is too large, then using either [gifsicle](http://www.lcdf.org/gifsicle/) or [ezgif.com](https://ezgif.com/optimize) you can try optimizing it
    - These instructions will use ezgif as its simpler, being a website
 10. Open https://ezgif.com/optimize, and upload your GIF
 11. Try different compression levels until you find the best one under 15,472 bytes (15.11KiB), ideally a bit under as GIMP may increase the size a bit
