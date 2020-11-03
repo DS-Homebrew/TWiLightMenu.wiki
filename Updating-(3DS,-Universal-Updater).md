@@ -1,9 +1,10 @@
 ### Updating
 1. Open Universal-Updater
    - If you don't have it, follow the [installing](installing-%283ds,-universal-updater%29) instructions
-1. Select `Scripts`, `Script list`, then the `NTR/TWL` script
-1. Select `TWiLight Menu++ Release`
+1. Find TWiLight Menu++ in the app grid, you can search for it if your having trouble finding it
+1. Press `A` or tap the download icon in the sidebar and select `TWiLight Menu++` to install it
    - This will take a while
+
 
 ### More steps for the flashcard side
 
