@@ -11,6 +11,7 @@ Requires an Old/New Nintendo 3DS or 2DS console.
 1. Hold Y and press B.
 1. Select `GPU scale test`, and press B. (Ignore health hazard warning, if you can handle it.)
    - Re-do the guide, but skip steps 5 and 6, if widescreen isn't working later on.
+   - If it still doesn't work, wait for RTCom-activated widescreen to be released.
 1. Press X+START to generate a `TwlBg.cxi` file with widescreen.
    - If the top screen doesn't indicate that wide patch is enabled, start from step 4 again.
 1. In the TWiLight Menu++ settings, switch the page to `Misc settings`, and set `Screen Aspect Ratio` to `16:10`.
