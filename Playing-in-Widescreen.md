@@ -10,6 +10,7 @@ Requires an Old/New Nintendo 3DS or 2DS console.
 1. Launch TWPatch.
 1. Press X+START to generate a `TwlBg.cxi` file with widescreen.
    - If the top screen doesn't indicate that wide patch is enabled, start from step 4 again.
+   - If widescreen still doesn't work, wait for RTCom-activated widescreen to be released.
 1. In the TWiLight Menu++ settings, switch the page to `Misc settings`, and set `Screen Aspect Ratio` to `16:10`.
    - This can be done per-game as well.
 
