@@ -3,3 +3,7 @@
 TWiLight Menu++ is an open-source DSi Menu upgrade/replacement, and frontend for nds-bootstrap for DSi, 3DS, and flashcards.
 
 For info on how to install, click on the page in the sidebar for your console in the Installing section.
+
+---
+
+There is a WIP improved version of this wiki at https://wiki.ds-homebrew.com/twilightmenu
