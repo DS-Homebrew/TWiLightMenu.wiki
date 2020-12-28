@@ -1,4 +1,4 @@
-The TWiLight Menu++ Updater has been deprecated due to instability and lack of advantages over recent Universal-Updater updates. Please follow the [Universal-Updater instructions](Installing-%283DS%2C-Universal-Updater%29/_edit) instead
+The TWiLight Menu++ Updater has been deprecated due to instability and lack of advantages over recent Universal-Updater updates. Please follow the [Universal-Updater instructions](Installing-%283DS%2C-Universal-Updater%29) instead
 
 <details>
 <summary>Old instructions</summary>
