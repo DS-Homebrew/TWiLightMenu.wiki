@@ -1,3 +1,8 @@
+The TWiLight Menu++ Updater has been deprecated due to instability and lack of advantages over recent Universal-Updater updates. Please follow the [Universal-Updater instructions](Installing-%283DS%2C-Universal-Updater%29/_edit) instead
+
+<details>
+<summary>Old instructions</summary>
+
 ### Requirements
 
 * The latest version of [FBI](https://github.com/Steveice10/FBI/releases)
@@ -24,3 +29,5 @@
 1. Select `Release` next to `TWLMenu++`
    - This will take a while
 1. Select `Release` next to `nds-bootstrap`
+
+</details>
