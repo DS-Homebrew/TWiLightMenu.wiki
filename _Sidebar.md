@@ -3,8 +3,7 @@
 
 - [Flashcard](installing-%28flashcard%29)
 - [DSi](installing-%28dsi%29)
-- [3DS](installing-%283ds%29)
-   - [Universal-Updater](installing-%283ds,-universal-updater%29)
+- [3DS](installing-%283ds,-universal-updater%29)
    - [Manual](installing-%283ds,-manual%29)
 
 </details>
