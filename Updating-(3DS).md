@@ -1,4 +1,4 @@
-The TWiLight Menu++ Updater has been deprecated due to instability and lack of advantages over recent Universal-Updater updates. Please follow the [Universal-Updater instructions](https://github.com/DS-Homebrew/TWiLightMenu/wiki/updating-%283ds,-universal-updater%29) instead
+The TWiLight Menu++ Updater has been deprecated due to instability and lack of advantages over recent Universal-Updater updates. Please follow the [Universal-Updater instructions](https://wiki.ds-homebrew.com/twilightmenu/updating-3ds.html) instead
 
 <details>
 <summary>Old instructions</summary>
