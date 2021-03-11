@@ -1,1 +1,1 @@
-This has been moved to https://wiki.ds-homebrew.com/twilightmenu/updating-3ds?tab=manual#tab-manual
+This has been moved to https://wiki.ds-homebrew.com/twilightmenu/installing-3ds?tab=manual#tab-manual
