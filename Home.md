@@ -1,3 +1,1 @@
-# Welcome to the TWiLight Menu++ wiki!
-
-We have officially [moved](https://wiki.ds-homebrew.com/twilightmenu) to a website.
+For information on TWiLight Menu++, please see its section on the [DS-Homebrew Wiki](https://wiki.ds-homebrew.com/twilightmenu/).
